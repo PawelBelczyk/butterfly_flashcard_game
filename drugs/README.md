@@ -20,8 +20,9 @@ npm run dev      # Start Vite development server
 npm run build    # Create production build
 npm run preview  # Preview the production build
 npm run lint     # Run Oxlint
-npm run deploy   # Build and publish dist/ to GitHub Pages
 ```
+
+A `deploy` script is configured in `package.json`, but the current manifest does not declare the `gh-pages` package. Verify or add that dependency before using the deployment script.
 
 ## Application structure
 
