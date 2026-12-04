@@ -1,16 +1,39 @@
-# React + Vite
+# Drug Memory — application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React/Vite implementation of the Drug Memory card game. This directory contains the runnable frontend application.
 
-Currently, two official plugins are available:
+For project overview and repository-level instructions, see the [root README](../README.md).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Development
 
-## React Compiler
+Requirements: Node.js compatible with the Vite version specified in `package.json`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+## Scripts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run dev      # Start Vite development server
+npm run build    # Create production build
+npm run preview  # Preview the production build
+npm run lint     # Run Oxlint
+npm run deploy   # Build and publish dist/ to GitHub Pages
+```
+
+## Application structure
+
+- `src/App.jsx` — game state, scoring and round flow;
+- `src/api/drugs.js` — retrieves medication concepts from RxNorm;
+- `src/components` — header, card grid, scoreboard and game messages;
+- `public/drugs` — local card images.
+
+## Data source
+
+Medication concept names are retrieved from the public [RxNorm API](https://rxnav.nlm.nih.gov/). The game uses a fixed list of medication search terms and associates the returned concepts with local images.
+
+## Scope
+
+This is a portfolio memory game. It is not a medicines database, prescribing tool or source of clinical recommendations.
