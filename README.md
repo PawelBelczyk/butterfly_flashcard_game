@@ -42,10 +42,9 @@ npm run dev      # Start development server
 npm run build    # Create production build
 npm run preview  # Preview production build
 npm run lint     # Run Oxlint
-npm run deploy   # Build and publish to GitHub Pages
 ```
 
-The deploy script uses the `gh-pages` package and publishes the contents of `dist/`.
+A `deploy` script is present in the application manifest. Before using it, verify that the `gh-pages` package is installed: the current package manifest does not declare it as a dependency.
 
 ## How the game works
 
